@@ -1,0 +1,13 @@
+{
+  "name": "Hysteria2 + Salamander Builder",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "sudo apt update && sudo apt install -y curl wget openssh-client",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode-remote.remote-ssh"]
+    }
+  }
+}
